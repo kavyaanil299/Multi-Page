@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  background: #333;
+  padding: 15px;
+}
+
+.link {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.link.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.page {
+  padding: 20px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-top: 10px;
+}
